@@ -27,7 +27,7 @@ import (
 	"time"
 
 	amqp "github.com/rabbitmq/amqp091-go"
-	"github.com/shopflow/shopflow/config"
+	"github.com/Maazaowski/ShopFlow/config"
 	"go.uber.org/zap"
 )
 

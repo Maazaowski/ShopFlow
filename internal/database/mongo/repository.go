@@ -19,7 +19,7 @@ import (
 	"go.mongodb.org/mongo-driver/bson/primitive"
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
-	"github.com/shopflow/shopflow/internal/domain"
+	"github.com/Maazaowski/ShopFlow/internal/domain"
 )
 
 var ErrNotFound = errors.New("document not found")

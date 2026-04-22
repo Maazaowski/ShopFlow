@@ -17,7 +17,7 @@ import (
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
-	"github.com/shopflow/shopflow/config"
+	"github.com/Maazaowski/ShopFlow/config"
 )
 
 // Client wraps the mongo client and exposes the target database.

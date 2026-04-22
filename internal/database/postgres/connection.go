@@ -12,7 +12,7 @@ import (
 	"time"
 
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/shopflow/shopflow/config"
+	"github.com/Maazaowski/ShopFlow/config"
 )
 
 // DB is a thin wrapper so callers only see our interface, not the raw pool.

@@ -14,7 +14,7 @@
 syntax = "proto3";
 
 package order;
-option go_package = "github.com/shopflow/shopflow/internal/grpc/pb";
+option go_package = "github.com/Maazaowski/ShopFlow/internal/grpc/pb";
 
 import "google/protobuf/timestamp.proto";
 

@@ -15,7 +15,7 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
-	"github.com/shopflow/shopflow/internal/domain"
+	"github.com/Maazaowski/ShopFlow/internal/domain"
 	"golang.org/x/crypto/bcrypt"
 )
 

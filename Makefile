@@ -40,7 +40,7 @@ run-worker:
 
 proto:
 	@if not exist $(PB_OUT) mkdir $(PB_OUT)
-	protoc --go_out=$(PB_OUT) --go_opt=paths=source_relative --go-grpc_out=$(PB_OUT) --go-grpc_opt=paths=source_relative $(PROTO_DIR)/*.proto
+	protoc -I $(PROTO_DIR) --go_out=$(PB_OUT) --go_opt=paths=source_relative --go-grpc_out=$(PB_OUT) --go-grpc_opt=paths=source_relative order.proto
 	@echo "Proto files generated in ./$(PB_OUT)"
 
 ## ── Database migrations (golang-migrate) ─────────────────────────────────────
@@ -69,8 +69,8 @@ infra-up:
 infra-down:
 	docker compose down
 
-infra-clean:
-	docker compose down -v   # also removes volumes (deletes all data!)
+infra-clean:  ## also removes volumes (deletes all data!)
+	docker compose down -v
 
 ## ── Code quality ─────────────────────────────────────────────────────────────
 

@@ -21,7 +21,7 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/metadata"
 
-	pb "github.com/shopflow/shopflow/internal/grpc/pb"
+	pb "github.com/Maazaowski/ShopFlow/internal/grpc/pb"
 )
 
 // OrderClient wraps the generated gRPC stub with application-level helpers.

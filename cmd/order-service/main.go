@@ -12,9 +12,9 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/shopflow/shopflow/config"
-	"github.com/shopflow/shopflow/internal/database/postgres"
-	grpcserver "github.com/shopflow/shopflow/internal/grpc/server"
+	"github.com/Maazaowski/ShopFlow/config"
+	"github.com/Maazaowski/ShopFlow/internal/database/postgres"
+	grpcserver "github.com/Maazaowski/ShopFlow/internal/grpc/server"
 )
 
 func main() {

@@ -8,7 +8,7 @@ import (
 	"time"
 
 	amqp "github.com/rabbitmq/amqp091-go"
-	"github.com/shopflow/shopflow/internal/domain"
+	"github.com/Maazaowski/ShopFlow/internal/domain"
 	"go.uber.org/zap"
 )
 

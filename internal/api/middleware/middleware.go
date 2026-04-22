@@ -18,7 +18,7 @@ import (
 
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
-	"github.com/shopflow/shopflow/internal/database/redis"
+	"github.com/Maazaowski/ShopFlow/internal/database/redis"
 	"go.uber.org/zap"
 )
 

@@ -1,4 +1,4 @@
-module github.com/shopflow/shopflow
+module github.com/Maazaowski/ShopFlow
 
 go 1.23
 

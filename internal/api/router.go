@@ -10,9 +10,9 @@ import (
 
 	"github.com/go-chi/chi/v5"
 	chimiddleware "github.com/go-chi/chi/v5/middleware"
-	"github.com/shopflow/shopflow/internal/api/handlers"
-	"github.com/shopflow/shopflow/internal/api/middleware"
-	"github.com/shopflow/shopflow/internal/database/redis"
+	"github.com/Maazaowski/ShopFlow/internal/api/handlers"
+	"github.com/Maazaowski/ShopFlow/internal/api/middleware"
+	"github.com/Maazaowski/ShopFlow/internal/database/redis"
 	"go.uber.org/zap"
 )
 

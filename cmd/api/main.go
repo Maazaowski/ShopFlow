@@ -22,14 +22,14 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/shopflow/shopflow/config"
-	"github.com/shopflow/shopflow/internal/api"
-	"github.com/shopflow/shopflow/internal/api/handlers"
-	"github.com/shopflow/shopflow/internal/broker/kafka"
-	"github.com/shopflow/shopflow/internal/broker/rabbitmq"
-	mongoRepo "github.com/shopflow/shopflow/internal/database/mongo"
-	"github.com/shopflow/shopflow/internal/database/postgres"
-	redisClient "github.com/shopflow/shopflow/internal/database/redis"
+	"github.com/Maazaowski/ShopFlow/config"
+	"github.com/Maazaowski/ShopFlow/internal/api"
+	"github.com/Maazaowski/ShopFlow/internal/api/handlers"
+	"github.com/Maazaowski/ShopFlow/internal/broker/kafka"
+	"github.com/Maazaowski/ShopFlow/internal/broker/rabbitmq"
+	mongoRepo "github.com/Maazaowski/ShopFlow/internal/database/mongo"
+	"github.com/Maazaowski/ShopFlow/internal/database/postgres"
+	redisClient "github.com/Maazaowski/ShopFlow/internal/database/redis"
 )
 
 func main() {

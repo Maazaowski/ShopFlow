@@ -17,11 +17,11 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/shopflow/shopflow/config"
-	"github.com/shopflow/shopflow/internal/broker/kafka"
-	"github.com/shopflow/shopflow/internal/broker/rabbitmq"
-	"github.com/shopflow/shopflow/internal/database/postgres"
-	"github.com/shopflow/shopflow/internal/domain"
+	"github.com/Maazaowski/ShopFlow/config"
+	"github.com/Maazaowski/ShopFlow/internal/broker/kafka"
+	"github.com/Maazaowski/ShopFlow/internal/broker/rabbitmq"
+	"github.com/Maazaowski/ShopFlow/internal/database/postgres"
+	"github.com/Maazaowski/ShopFlow/internal/domain"
 )
 
 func main() {

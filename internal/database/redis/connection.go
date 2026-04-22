@@ -12,7 +12,7 @@ import (
 	"time"
 
 	"github.com/redis/go-redis/v9"
-	"github.com/shopflow/shopflow/config"
+	"github.com/Maazaowski/ShopFlow/config"
 )
 
 // Client wraps the go-redis client.

@@ -24,9 +24,9 @@ import (
 	"google.golang.org/protobuf/types/known/timestamppb"
 
 	"github.com/google/uuid"
-	"github.com/shopflow/shopflow/internal/database/postgres"
-	"github.com/shopflow/shopflow/internal/domain"
-	pb "github.com/shopflow/shopflow/internal/grpc/pb"
+	"github.com/Maazaowski/ShopFlow/internal/database/postgres"
+	"github.com/Maazaowski/ShopFlow/internal/domain"
+	pb "github.com/Maazaowski/ShopFlow/internal/grpc/pb"
 )
 
 // OrderServer implements the pb.OrderServiceServer interface.

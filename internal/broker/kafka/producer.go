@@ -20,8 +20,8 @@ import (
 	"time"
 
 	"github.com/segmentio/kafka-go"
-	"github.com/shopflow/shopflow/config"
-	"github.com/shopflow/shopflow/internal/domain"
+	"github.com/Maazaowski/ShopFlow/config"
+	"github.com/Maazaowski/ShopFlow/internal/domain"
 	"go.uber.org/zap"
 )
 
