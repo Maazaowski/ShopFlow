@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p shopflow)",
+      "Bash(go mod:*)",
+      "Read(//usr/local/go/bin/**)",
+      "Read(//c/Program Files/Go/bin/**)",
+      "Bash(cmd.exe /c \"where go\")",
+      "Bash(powershell.exe -Command \"Get-Command go -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Bash(cmd.exe /c \"where make\")",
+      "Bash(cmd.exe /c \"where make & echo --- & dir \\\\\"C:\\\\Program Files\\\\GnuWin32\\\\bin\\\\make.exe\\\\\" 2>nul & dir \\\\\"C:\\\\ProgramData\\\\chocolatey\\\\bin\\\\make.exe\\\\\" 2>nul & powershell -Command \\\\\"[System.Environment]::GetEnvironmentVariable\\('PATH','Machine'\\) | Select-String -Pattern 'make|gnu|gnuwin' -AllMatches\\\\\"\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem 'C:\\\\Program Files\\\\*' -Recurse -Filter 'make.exe' -ErrorAction SilentlyContinue | Select-Object FullName\")",
+      "Bash(powershell.exe -Command ':*)"
+    ]
+  }
+}

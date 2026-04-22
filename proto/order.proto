@@ -1,0 +1,90 @@
+// Protocol Buffer definition for the Order Service.
+//
+// Interview concepts:
+//   - gRPC uses HTTP/2 for transport (multiplexed, binary framing, header compression)
+//   - Protobuf encoding is compact binary — much smaller than JSON
+//   - Service types:
+//       Unary RPC        — single request, single response (like REST)
+//       Server Streaming — single request, stream of responses
+//       Client Streaming — stream of requests, single response
+//       Bidirectional    — both sides stream simultaneously
+//   - Field numbers must never change (they're in the binary wire format)
+//   - Use oneof for sum types, repeated for arrays, map for maps
+
+syntax = "proto3";
+
+package order;
+option go_package = "github.com/shopflow/shopflow/internal/grpc/pb";
+
+import "google/protobuf/timestamp.proto";
+
+// ─── Messages ─────────────────────────────────────────────────────────────────
+
+message OrderItem {
+  string product_id = 1;
+  string name       = 2;
+  int32  quantity   = 3;
+  double unit_price = 4;
+}
+
+message Order {
+  string                    id          = 1;
+  string                    user_id     = 2;
+  repeated OrderItem        items       = 3;
+  string                    status      = 4;
+  double                    total_price = 5;
+  google.protobuf.Timestamp created_at  = 6;
+  google.protobuf.Timestamp updated_at  = 7;
+}
+
+// ─── Request / Response types ─────────────────────────────────────────────────
+
+message CreateOrderRequest {
+  string             user_id = 1;
+  repeated OrderItem items   = 2;
+}
+
+message CreateOrderResponse {
+  Order order = 1;
+}
+
+message GetOrderRequest {
+  string order_id = 1;
+}
+
+message GetOrderResponse {
+  Order order = 1;
+}
+
+message UpdateOrderStatusRequest {
+  string order_id = 1;
+  string status   = 2;
+}
+
+message UpdateOrderStatusResponse {
+  Order order = 1;
+}
+
+// Streaming: watch order status changes in real time
+message WatchOrderRequest {
+  string order_id = 1;
+}
+
+message OrderStatusUpdate {
+  string                    order_id   = 1;
+  string                    status     = 2;
+  google.protobuf.Timestamp updated_at = 3;
+}
+
+// ─── Service definition ───────────────────────────────────────────────────────
+
+service OrderService {
+  // Unary — standard request/response
+  rpc CreateOrder(CreateOrderRequest)           returns (CreateOrderResponse);
+  rpc GetOrder(GetOrderRequest)                 returns (GetOrderResponse);
+  rpc UpdateOrderStatus(UpdateOrderStatusRequest) returns (UpdateOrderStatusResponse);
+
+  // Server streaming — server sends a stream of updates to one client request
+  // Client calls this once and receives a stream of status change events.
+  rpc WatchOrder(WatchOrderRequest) returns (stream OrderStatusUpdate);
+}
